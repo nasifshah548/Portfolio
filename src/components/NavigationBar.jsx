@@ -10,7 +10,7 @@ import {
 import { motion } from "framer-motion";
 import { Sun, Moon } from "lucide-react";
 
-const NavBar = ({ darkMode, toggleDarkMode }) => {
+const NavigationBar = ({ darkMode, toggleDarkMode }) => {
   const [activeTab, setActiveTab] = useState("Home");
 
   const navItems = [
@@ -96,4 +96,4 @@ const NavBar = ({ darkMode, toggleDarkMode }) => {
   );
 };
 
-export default NavBar;
+export default NavigationBar;

@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import NavBar from "./components/NavBar";
+import NavigationBar from "./components/NavigationBar";
+import Hero from "./components/Hero";
 
 const App = () => {
   const [darkMode, setDarkMode] = useState(true);
@@ -32,7 +33,8 @@ const App = () => {
           : `bg-linear-to-br from-gray-50 to-red-50 min-h-screen`
       }
     >
-      <NavBar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
+      <NavigationBar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
+      <Hero />
     </div>
   );
 };
