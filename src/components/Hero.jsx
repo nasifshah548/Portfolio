@@ -87,17 +87,17 @@ const Hero = () => {
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-3 dark:text-white text-gray-900">
               Hi, I'm{" "}
-              <span className="text-red-600 dark:text-red-400">Nasif</span>
+              <span className="text-red-600 dark:text-red-400">Nasif Shah</span>
             </h1>
 
             <h2 className="text-xl sm:text-2xl font-mono mb-4 dark:text-red-400 text-red-600">
               <span className="text-gray-400 dark:text-gray-500">&lt;</span>
-              Frontend Developer
+              Web Developer
               <span className="text-gray-400 dark:text-gray-500">&gt;</span>
             </h2>
 
             <p className="mb-6 leading-relaxed max-w-md lg:max-w-lg dark:text-gray-300 text-gray-700">
-              I craft beautiful and responsive web experiences with modern
+              I build beautiful and responsive web applications with modern
               technologies.
             </p>
 
