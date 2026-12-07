@@ -4,6 +4,7 @@ import "aos/dist/aos.css";
 import NavigationBar from "./components/NavigationBar";
 import Hero from "./components/Hero";
 import About from "./components/About";
+import Skills from "./components/Skills";
 
 const App = () => {
   const [darkMode, setDarkMode] = useState(true);
@@ -37,6 +38,7 @@ const App = () => {
       <NavigationBar darkMode={darkMode} toggleDarkMode={toggleDarkMode} />
       <Hero />
       <About />
+      <Skills />
     </div>
   );
 };

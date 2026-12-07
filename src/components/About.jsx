@@ -23,7 +23,7 @@ const About = () => {
     {
       icon: FaGithub,
       label: "GitHub",
-      color: "hover:text-blue-500 hover:border-blue-500/40",
+      color: "hover:text-green-500 hover:border-green-500/40",
     },
     {
       icon: FaYoutube,
@@ -33,7 +33,7 @@ const About = () => {
     {
       icon: FaFacebook,
       label: "Facebook",
-      color: "hover:text-green-500 hover:border-green-500/40",
+      color: "hover:text-blue-500 hover:border-blue-500/40",
     },
   ];
 
@@ -104,21 +104,33 @@ const About = () => {
               Digital Reality
             </span>
           </h2>
+          <div className="max-w-xl space-y-5 mb-8">
+            <p className="text-base lg:text-lg leading-8 dark:text-gray-300 text-gray-700">
+              I'm a Computer Science graduate and a Web Developer, passionate
+              about transforming ideas into meaningful digital experiences. With
+              professional experience at{" "}
+              <strong className="text-red-600 dark:text-red-400">IBM</strong>,
+              I've had the opportunity to work on customer-facing applications,
+              build responsive user interfaces, and collaborate on
+              technology-driven solutions.
+            </p>
 
-          <p
-            className="text-base lg:text-lg mb-8 leading-relaxed
-          dark:text-gray-300 text-gray-700 max-w-xl"
-          >
-            Bacon ipsum dolor amet brisket salami pastrami tri-tip. Prosciutto
-            andouille jowl chislic. Doner polony chislic, sausage burgdoggen
-            bacon porchetta cow tail pork belly ground round. Cow landjaeger
-            kevin burgdoggen salami, drumstick polony leberkas bresaola
-            porchetta. Landjaeger pork belly turducken, short ribs andouille
-            strip steak ham hock jerky polony jowl shankle. Shank filet mignon
-            venison porchetta t-bone pig pancetta fatback turkey shankle.
-            Shankle rump pork belly, pork corned beef biltong turkey.
-          </p>
+            <p className="text-base lg:text-lg leading-8 dark:text-gray-300 text-gray-700">
+              My technical journey spans{" "}
+              <strong>React, JavaScript, Redux, Python, REST APIs</strong>, and
+              modern web technologies. I enjoy exploring new tools, solving
+              problems, and continuously refining my skills through hands-on
+              projects and experimentation.
+            </p>
 
+            <p className="text-base lg:text-lg leading-8 dark:text-gray-300 text-gray-700">
+              Beyond writing code, I believe great development is about
+              understanding people, solving real-world problems, and creating
+              digital experiences that are both functional and enjoyable. I'm
+              always looking for opportunities to learn, grow, collaborate, and
+              turn ambitious ideas into reality.
+            </p>
+          </div>
           {/* SOCIAL LINKS */}
           <div className="flex gap-4 mb-8 flex-wrap justify-center lg:justify-start">
             {socialLinks.map((x, index) => {
