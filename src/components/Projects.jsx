@@ -1,62 +1,10 @@
 import { useRef } from "react";
-import project1 from "../assets/project1.png";
-import project2 from "../assets/project2.png";
-import project3 from "../assets/project3.png";
-import project4 from "../assets/project4.png";
-import project5 from "../assets/project5.png";
-import project6 from "../assets/project6.png";
-
+import projectList from "../data/projectList";
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
-
 import { FaGithub } from "react-icons/fa";
 
 const Projects = () => {
   const scrollRef = useRef(null);
-
-  const projectsData = [
-    {
-      id: 1,
-      image: project1,
-      title: "3D Portfolio Website",
-      desc: "A modern portfolio website showcasing creative design and interactive experiences.",
-      tags: ["React JS", "Tailwind CSS", "Framer Motion"],
-    },
-    {
-      id: 2,
-      image: project2,
-      title: "3D Portfolio Website",
-      desc: "A responsive web experience featuring modern layouts and beautiful animations.",
-      tags: ["React JS", "Tailwind CSS", "Framer Motion"],
-    },
-    {
-      id: 3,
-      image: project3,
-      title: "3D Portfolio Website",
-      desc: "A dashboard interface featuring light and dark themes and interactive data visualization.",
-      tags: ["React JS", "Tailwind CSS", "Framer Motion"],
-    },
-    {
-      id: 4,
-      image: project4,
-      title: "Web Application",
-      desc: "A responsive application built with modern frontend technologies.",
-      tags: ["React JS", "JavaScript", "CSS"],
-    },
-    {
-      id: 5,
-      image: project5,
-      title: "Creative Web Project",
-      desc: "An interactive web project focused on user experience and clean design.",
-      tags: ["React JS", "Tailwind CSS", "Framer Motion"],
-    },
-    {
-      id: 6,
-      image: project6,
-      title: "Modern Website",
-      desc: "A modern website designed with responsive layouts and reusable components.",
-      tags: ["React JS", "JavaScript", "CSS"],
-    },
-  ];
 
   const handleScroll = (direction) => {
     if (scrollRef.current) {
@@ -105,7 +53,7 @@ const Projects = () => {
           ref={scrollRef}
           className="flex gap-6 overflow-x-auto overflow-y-hidden scrollbar-none snap-x snap-mandatory w-full pb-4"
         >
-          {projectsData.map((x) => (
+          {projectList.map((x) => (
             <div
               key={x.id}
               className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] shrink-0 snap-start group rounded-3xl overflow-hidden border-2 transition-all duration-300 dark:border-zinc-800/60 border-gray-100 dark:bg-zinc-900/40 bg-white hover:border-red-500/50 dark:hover:border-red-500/50 hover:shadow-[0_20px_40px_rgba(220,38,38,0.15)] flex flex-col"
@@ -149,20 +97,18 @@ const Projects = () => {
                   {/* Project Links */}
                   <div className="flex items-center gap-4 pt-2 border-t dark:border-zinc-800/80 border-gray-100">
                     <a
-                      href="#"
+                      href={x.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-medium transition-colors duration-300 dark:text-gray-400 text-gray-600 dark:hover:text-white hover:text-black"
                     >
                       <FaGithub size={14} />
                       Code
                     </a>
 
                     <a
-                      href="#"
+                      href={x.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-medium transition-colors duration-300 dark:text-gray-400 text-gray-600 dark:hover:text-white hover:text-black"
                     >
                       <ExternalLink size={14} />
                       Live Demo
