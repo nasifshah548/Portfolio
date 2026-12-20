@@ -1,42 +1,8 @@
-import {
-  FaFacebook,
-  FaYoutube,
-  FaGithub,
-  FaTiktok,
-  FaInstagram,
-} from "react-icons/fa";
+import socialList from "../data/socialList";
 import { ArrowRight } from "lucide-react";
 import about from "../assets/about.png";
 
 const About = () => {
-  const socialLinks = [
-    {
-      icon: FaInstagram,
-      label: "Instagram",
-      color: "hover:text-pink-500 hover:border-pink-500/40",
-    },
-    {
-      icon: FaTiktok,
-      label: "TikTok",
-      color: "hover:text-purple-500 hover:border-purple-500/40",
-    },
-    {
-      icon: FaGithub,
-      label: "GitHub",
-      color: "hover:text-green-500 hover:border-green-500/40",
-    },
-    {
-      icon: FaYoutube,
-      label: "YouTube",
-      color: "hover:text-red-500 hover:border-red-500/40",
-    },
-    {
-      icon: FaFacebook,
-      label: "Facebook",
-      color: "hover:text-blue-500 hover:border-blue-500/40",
-    },
-  ];
-
   return (
     <section
       id="about"
@@ -133,7 +99,7 @@ const About = () => {
           </div>
           {/* SOCIAL LINKS */}
           <div className="flex gap-4 mb-8 flex-wrap justify-center lg:justify-start">
-            {socialLinks.map((x, index) => {
+            {socialList.map((x, index) => {
               const IconComponent = x.icon;
 
               return (

@@ -5,7 +5,7 @@
   FaYoutube,
   FaFacebook,
 } from "react-icons/fa"; */
-import hero from "../assets/hero-1.png";
+import hero from "../assets/hero.png";
 import { DownloadIcon, Mail } from "lucide-react";
 import CV from "../assets/CV.pdf";
 
