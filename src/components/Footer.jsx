@@ -24,13 +24,13 @@ const Footer = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Visit GitHub profile"
-            className="text-gray-700 dark:text-gray-300 hover:text-red-500 transition-colors"
+            className="text-gray-700 dark:text-gray-300 hover:text-blue-500 transition-colors"
           >
             <FaGithub size={21} />
           </a>
 
           <a
-            href="https://www.linkedin.com/in/nasif-ali-shah/"
+            href="www.linkedin.com/in/nasif-ali-shah"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Visit LinkedIn profile"
