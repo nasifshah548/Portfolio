@@ -1,4 +1,7 @@
 import certificateImg from "../assets/certificate.png";
+
+import certificateList from "../data/certificateList";
+
 import { motion } from "framer-motion";
 import { ExternalLink, Calendar, Award } from "lucide-react";
 
@@ -24,37 +27,6 @@ const itemVariants = {
 };
 
 const Certificates = () => {
-  const certificate = [
-    {
-      id: 1,
-      title: "Front-End Development",
-      issuer: "Meta",
-      date: "2020",
-      credentialUrl: "#",
-    },
-    {
-      id: 2,
-      title: "Front-End Development",
-      issuer: "Meta",
-      date: "2021",
-      credentialUrl: "#",
-    },
-    {
-      id: 3,
-      title: "Front-End Development",
-      issuer: "Meta",
-      date: "2022",
-      credentialUrl: "#",
-    },
-    {
-      id: 4,
-      title: "Front-End Development",
-      issuer: "Meta",
-      date: "2023",
-      credentialUrl: "#",
-    },
-  ];
-
   return (
     <section
       id="certificates"
@@ -90,6 +62,7 @@ const Certificates = () => {
             {/* Section Label */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-500/10 border border-red-500/20 mb-5">
               <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+
               <span className="text-sm font-medium dark:text-gray-300 text-gray-700">
                 Certifications
               </span>
@@ -111,12 +84,12 @@ const Certificates = () => {
               viewport={{ once: true, margin: "-100px" }}
               className="grid grid-cols-1 border-t border-b border-gray-200/50 dark:border-zinc-800/50 w-full"
             >
-              {certificate.map((x, index) => (
+              {certificateList.map((x, index) => (
                 <motion.div
                   key={x.id}
                   variants={itemVariants}
                   className={`p-3 sm:p-4 flex flex-col justify-between group relative transition-colors duration-300 hover:bg-red-500/5 dark:hover:bg-red-500/10 ${
-                    index !== certificate.length - 1
+                    index !== certificateList.length - 1
                       ? "border-b border-gray-200/50 dark:border-zinc-800/50"
                       : ""
                   }`}

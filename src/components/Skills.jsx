@@ -1,17 +1,12 @@
-const Skills = () => {
-  const skills = [
-    { name: "React", percentage: 90, color: "#61DAFB" },
-    { name: "JavaScript", percentage: 98, color: "#06B6D4" },
-    { name: "Python", percentage: 80, color: "#4FC08D" },
-    { name: "REST APIs", percentage: 75, color: "#F7DF1E" },
-  ];
+import skillList from "../data/skillList";
 
+const Skills = () => {
   return (
     <section
       id="skills"
       className="min-h-screen flex items-center py-20 px-4 sm:px-6 overflow-hidden relative"
     >
-      {/* Background effects */}
+      {/* Background Effects */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-red-500/5 rounded-full blur-3xl" />
         <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-red-500/5 rounded-full blur-3xl" />
@@ -40,7 +35,7 @@ const Skills = () => {
 
         {/* Skills Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
-          {skills.map((x, index) => {
+          {skillList.map((x, index) => {
             const radius = 60;
             const circumference = 2 * Math.PI * radius;
 
@@ -50,7 +45,7 @@ const Skills = () => {
 
             return (
               <div
-                key={x.name}
+                key={x.id}
                 className="flex flex-col items-center"
                 data-aos="fade-up"
                 data-aos-delay={index * 100}

@@ -22,7 +22,7 @@ const socialList = [
     label: "LinkedIn",
     icon: FaLinkedin,
     color: "hover:text-cyan-500 hover:border-cyan-500/40",
-    url: "www.linkedin.com/in/nasif-ali-shah/",
+    url: "www.linkedin.com/in/nasif-ali-shah",
   },
   {
     id: 3,
